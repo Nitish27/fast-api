@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+*.sqlite3
+*.db
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+# Ignore all .env.* files except .env.example
+!.env.example
+.env.*
+
+# Test and coverage
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# Migrations
+migrations/
+
+# Others
+*.bak
+*.swp
+*.tmp
+
+# Ignore compiled Cython files
+*.c
+*.cpp
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
